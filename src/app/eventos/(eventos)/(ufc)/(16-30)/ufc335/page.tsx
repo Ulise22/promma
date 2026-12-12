@@ -12,11 +12,11 @@ const ArticlesFooter = dynamic(() => import('@/app/components/recomendedArticles
 
 export const metadata: Metadata = {
     title: 'UFC 335: ¡Charles Olivera vs Diego Lopes!',
-    description: "",
+    description: "Último evento de UFC del año con la pelea por el BMF entre Charles Oliveira y Diego Lopes. Y con la pelea coestelar siendo entre Alex Pereira y Sergei Pavlovich.",
     openGraph: {
-        images: '',
+        images: 'https://fullmma.org/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fufc335.7bf65016.webp&w=828&q=65',
         title: 'UFC 335: ¡Charles Olivera vs Diego Lopes!',
-        description: "",
+        description: "Último evento de UFC del año con la pelea por el BMF entre Charles Oliveira y Diego Lopes. Y con la pelea coestelar siendo entre Alex Pereira y Sergei Pavlovich.",
         url: 'https://fullmma.org/eventos/ufc335'
     }
 }
@@ -30,8 +30,8 @@ export default function UFC335 () {
                     <p>Último evento de UFC del año, y que mejor manera de cerrarlo  que un con una pelea por el BMF de la UFC, entre el actual campeón brasileño <Link href='/peleadores/charles-oliveira'>Charles Oliveira</Link> y su compatriota <Link href='/peleadores/diego-lopes'>Diego Lopes</Link> que sube de división para enfrentarlo en las 155lbs. Teniendo además una peleea coestelar espectacular, entre el excampeón de peso medio y peso semipesado <Link href='/peleadores/alex-pereira'>Alex Pereira</Link> que busca una victoria que le permita luchar por ser el primer triple campeón de la historia enfrentando al peligrosísimo luchador ruso <Link href='/peleadores/sergei-pavlovich'>Sergei Pavlovich</Link>. </p>
                     <p>Además tendremos importante presencia latina el día de hoy, con el excampeón mexicano <Link href='/peleadores/brandon-moreno'>Brandon Moreno</Link> enfrentando al estadounidense <b>Charles Johnson</b> en la cartelera estelar. Teniendo también al chileno <b>Chris Ewert</b> abriendo la cartelera estelar al enfrentando al estadounidense <b>Damian Pinas</b> en peso semipesado. Y teniendo la primer pelea de la noche va a estar el peruano <b>Nilson Rojas</b>, que en peso mosca enfrentará al brasileño <b>Roque Conceicao</b>. </p>
                     <h2 className={styles.article__fightsHierarchy}>Primeros Preliminares</h2>
-                    <h2></h2>
-                    <p></p>
+                    <h2>Roque Conceicao Derrota a Nilson Rojas por Decisión Unánime</h2>
+                    <p>Electrizante primer combate de la noche, con un <b>Nilson Rojas</b> que arrancó con todo, golpeando y lastimando enormemente a su rival, dando la sensación de estar cerca del nocaut. Lamentablemente el peruano no fue capaz de mantener este ritmo tan frenético y agresivo, siendo superado por un <b>Roque Conceicao</b> que fue de menos a más, finalizando el combate con más del doble de golpes que su rival, con un control y dominio total en el suelo, y dando la sensación de que con un poco más de suerte podría haber finalizado a su oponente. De esta manera, el brasileño se lleva la primer victoria de la noche por decisión unánime. </p>
                     {/* <h2 className={styles.article__fightsHierarchy}>Preliminares</h2>
                     <h2></h2>
                     <p></p>
