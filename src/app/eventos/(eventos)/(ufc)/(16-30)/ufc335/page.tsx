@@ -34,6 +34,8 @@ export default function UFC335 () {
                     <p>Electrizante primer combate de la noche, con un <b>Nilson Rojas</b> que arrancó con todo, golpeando y lastimando enormemente a su rival, dando la sensación de estar cerca del nocaut. Lamentablemente el peruano no fue capaz de mantener este ritmo tan frenético y agresivo, siendo superado por un <b>Roque Conceicao</b> que fue de menos a más, finalizando el combate con más del doble de golpes que su rival, con un control y dominio total en el suelo, y dando la sensación de que con un poco más de suerte podría haber finalizado a su oponente. De esta manera, el brasileño se lleva la primer victoria de la noche por decisión unánime. </p>
                     <h2>Angela Hill Derrota a Shanelle Dyer por Decisión Unánime</h2>
                     <p>Gran pelea entre estas 2 guerreras de Estados Unidos e Inglaterra, con la veterana americana <b>Angela Hill</b> siendo quien se llevó la victoria, al conectar los mejores golpes y estar cerca de conseguir el nocaut en el segundo asalto, convenciendo a los jueces de forma unánime de darle la victoria. </p>
+                    <h2>John Yannis Derrota a Malcolm Wellmaker por Decisión Dividida</h2>
+                    <p>Lindo combate el que acabamos de presenciar, que se mantuvo practicamente en su totalidad de pie, con ambos luchadores mostrando que no tenían miedo intercambiar golpes. Debido a esto fue difícil puntuar el enfrentamiento, con el estadounidense <b>John Yannis</b> siendo que finalmente se lleva la victoria por decisión dividida. </p>
                     {/* <h2 className={styles.article__fightsHierarchy}>Preliminares</h2>
                     <h2></h2>
                     <p></p>
