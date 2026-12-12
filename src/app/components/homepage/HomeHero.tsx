@@ -2,17 +2,17 @@ import Link from 'next/link'
 import styles from './homeHero.module.css'
 import Image from 'next/image'
 /* IMAGES */
-import prochazkaStirling from '@/assets/eventos/fight-night/0-150/16-30/prochazka-vs-stirling.webp'
+import ufc335 from '@/assets/eventos/ufc/0-150/16-30/ufc335.webp'
 import alexPereiraMecanico from '@/assets/articulos/0-100/80-90/alex_pereira-mecanico.webp'
 import alexPereiraTribu from '@/assets/articulos/0-100/70-80/alex_pereira-tribu.webp'
 
 export default function HomeHero () {
     return(
         <section className={styles.homehero}>
-            <Link className={styles.homehero__bigArticle} href='/eventos/ufc-fight-night-prochazka-vs-stirling'>
-                <Image className={styles.homehero__bigArticle__img} loading='eager' quality={75} src={prochazkaStirling} alt='' />
-                <h2 className={styles.home__title}>UFC Qatar: ¡Navajo Stirling Noquea a Jiri Prochazka en el Segundo Asalto! ¡Kevin Vallejos Derrota a Aljamain Sterling por Decisión Unánime!</h2>
-                <span>¡Dan Hooker Gana por Decisión Unánime y Brian Ortega se Retira! ¡Santiago Luna Derrota a Aleksandre Topuria por Decisión Dividida!</span>
+            <Link className={styles.homehero__bigArticle} href='/eventos/ufc335'>
+                <Image className={styles.homehero__bigArticle__img} loading='eager' quality={75} src={ufc335} alt='' />
+                <h2 className={styles.home__title}>UFC 335: ¡Charles Oliveira vs Diego Lopes! ¡Alex Pereira vs Sergei Pavlovich!</h2>
+                <span>¡Brandon Moreno vs Charles Johnson! ¡King Green vs Jared Gordon!</span>
             </Link>
             <Link className={`${styles.homehero__article} ${styles.normal2}`} href='/articulos/alex-pereira-mecanico'>
                 <Image className={styles.homehero__article__img} quality={50} src={alexPereiraMecanico} alt='' />
