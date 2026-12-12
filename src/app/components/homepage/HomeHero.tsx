@@ -3,8 +3,8 @@ import styles from './homeHero.module.css'
 import Image from 'next/image'
 /* IMAGES */
 import prochazkaStirling from '@/assets/eventos/fight-night/0-150/16-30/prochazka-vs-stirling.webp'
-import merabCardio from '@/assets/articulos/0-100/70-80/merab_dvalishvili-cardio.webp'
-import dvalishviliNariz from '@/assets/articulos/0-100/90-100/merab_dvalishvili-nariz.webp'
+import alexPereiraMecanico from '@/assets/articulos/0-100/80-90/alex_pereira-mecanico.webp'
+import alexPereiraTribu from '@/assets/articulos/0-100/70-80/alex_pereira-tribu.webp'
 
 export default function HomeHero () {
     return(
@@ -14,25 +14,25 @@ export default function HomeHero () {
                 <h2 className={styles.home__title}>UFC Qatar: ¡Navajo Stirling Noquea a Jiri Prochazka en el Segundo Asalto! ¡Kevin Vallejos Derrota a Aljamain Sterling por Decisión Unánime!</h2>
                 <span>¡Dan Hooker Gana por Decisión Unánime y Brian Ortega se Retira! ¡Santiago Luna Derrota a Aleksandre Topuria por Decisión Dividida!</span>
             </Link>
-            <Link className={`${styles.homehero__article} ${styles.normal2}`} href='/articulos/merab-dvalishvili-cardio'>
-                <Image className={styles.homehero__article__img} quality={50} src={merabCardio} alt='' />
+            <Link className={`${styles.homehero__article} ${styles.normal2}`} href='/articulos/alex-pereira-mecanico'>
+                <Image className={styles.homehero__article__img} quality={50} src={alexPereiraMecanico} alt='' />
                 <article className={styles.homehero__article__container}>
-                    <h2 className={styles.homehero__title}>El Cardio de Merab Dvalishvili</h2>
-                    <p>¿Cómo Conseguir el Cardio de Merab Dvalishvili? El Secreto de Merab Para Tener un Cardio Inhumano.</p>
+                    <h2 className={styles.homehero__title}>Alex Pereira: De Mecánico Alcoholico en Sao Paulo a ¿Triple Campeón de UFC?</h2>
+                    <p>La historia de superación de Alex Pereira, quien entrenó para superar su alcoholismo, y abandonó su taller mecánico para ser campeón de Kickboxing y de la UFC.</p>
                     <div className={styles.homehero__article__info}>
                         <h4>FULLMMA</h4>
-                        <p>18/09/2025</p>
+                        <p>06/06/2026</p>
                     </div>
                 </article>
             </Link>
-            <Link className={`${styles.homehero__article} ${styles.normal1}`} href='/articulos/merab-dvalishvili-nariz'>
-                <Image className={styles.homehero__article__img} quality={50} src={dvalishviliNariz} alt='' />
+            <Link className={`${styles.homehero__article} ${styles.normal1}`} href='/articulos/alex-pereira-tribu'>
+                <Image className={styles.homehero__article__img} quality={50} src={alexPereiraTribu} alt='' />
                 <article className={styles.homehero__article__container}>
-                    <h2 className={styles.homehero__title}>¿Qué le pasó a Merab Dvalishvili en la Nariz?</h2>
-                    <p>Un repaso completo a las tres fracturas de nariz de Merab Dvalishvili: cómo ocurrieron, qué le dijo el cirujano y por qué prefiere pelear con la nariz torcida antes que parar un año.</p>
+                    <h2 className={styles.homehero__title}>¿Cuál es la Tribu de Alex Pereira?</h2>
+                    <p>El origen de Alex Pereira y su relación la tribu indigena brasileña Pataxó, de la que es descendiente</p>
                     <div className={styles.homehero__article__info}>
                         <h4>FULLMMA</h4>
-                        <p>20/10/2026</p>
+                        <p>09/09/2025</p>
                     </div>
                 </article>
             </Link>

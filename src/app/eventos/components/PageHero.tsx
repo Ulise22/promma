@@ -4,7 +4,7 @@ import Image from 'next/image'
 /* IMAGES */
 import ufc334 from '@/assets/eventos/ufc/0-150/16-30/ufc334.webp'
 import cortesAcostaVSWalker from '@/assets/eventos/fight-night/0-150/16-30/cortes_acosta-vs-walker.webp'
-import buckleyVSMallot from '@/assets/eventos/fight-night/0-150/16-30/buckley-vs-malott.webp'
+import prochazkaStirling from '@/assets/eventos/fight-night/0-150/16-30/prochazka-vs-stirling.webp'
 
 export default function PageHero () {
     return(
@@ -14,18 +14,18 @@ export default function PageHero () {
                 <h2 className={styles.page__title}>UFC 334: ¡Ciryl Gane Derrota a Josh Hokit por Decisión Unánime en La Pelea de la Noche! ¡Kayla Harrison Somete a Amanda Nunes en el Cuarto Asalto y Sigue Siendo Campeona!</h2>
                 <p>¡Caio Borralho Derrota a Yousri Belgaroui por Decisión Unánime! ¡Uros Medic y Kevin Holland Empatan Por Decisión Mayoritaria!</p>
             </Link>
-            <Link className={`${styles.pagehero__article} ${styles.normal2}`} href='/eventos/ufc-fight-night-buckley-vs-malott'>
-                <Image className={styles.pagehero__article__img} quality={50} src={buckleyVSMallot} alt='' />
+            <Link className={`${styles.pagehero__article} ${styles.normal1}`} href='/eventos/ufc-fight-night-prochazka-vs-stirling'>
+                <Image className={styles.pagehero__article__img} quality={50} src={prochazkaStirling} alt='' />
                 <article className={styles.pagehero__article__container}>
-                    <h2 className={styles.pagehero__title}>UFC Fight Night: ¡Mike Malott Noquea a Joaquin Buckley en el Segundo Asalto!</h2>
-                    <p>¡Jasmine Jasudavicius Derrota a Erin Blanchfield Por Decisión Unánime! ¡Cristian Perez Noquea a Kyle Nelson en el Primer Asalto!</p>
+                    <h2 className={styles.pagehero__title}>UFC Qatar: ¡Navajo Stirling Noquea a Jiri Prochazka en el Segundo Asalto! ¡Kevin Vallejos Derrota a Aljamain Sterling por Decisión Unánime!</h2>
+                    <p>¡Dan Hooker Gana por Decisión Unánime y Brian Ortega se Retira! ¡Santiago Luna Derrota a Aleksandre Topuria por Decisión Dividida!</p>
                     <div className={styles.pagehero__article__info}>
                         <h4>FULLMMA</h4>
-                        <p>17/10/2026</p>
+                        <p>21/11/2026</p>
                     </div>
                 </article>
             </Link>
-            <Link className={`${styles.pagehero__article} ${styles.normal1}`} href='/eventos/ufc-fight-night-cortes-acosta-vs-walker'>
+            <Link className={`${styles.pagehero__article} ${styles.normal2}`} href='/eventos/ufc-fight-night-cortes-acosta-vs-walker'>
                 <Image className={styles.pagehero__article__img} quality={50} src={cortesAcostaVSWalker} alt='' />
                 <article className={styles.pagehero__article__container}>
                     <h2 className={styles.pagehero__title}>UFC Fight Night: ¡Johnny Walker Noquea a Waldo Cortes Acosta en el Tercer Asalto y da la Sorpresa!</h2>
