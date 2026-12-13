@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 export default function UFC335 () {
     return(
         <main>
-            <ArticleHero title="UFC 335: ¡Charles Oliveira vs Diego Lopes! ¡Alex Pereira vs Sergei Pavlovich!" subtitle='¡Brandon Moreno vs Charles Johnson! ¡Jared Gordon Derrota a King Green por Decisión Unánime!' image={hero} date='2026-12-12' author={null} updatedDate={null} />
+            <ArticleHero title="UFC 335: ¡Charles Oliveira vs Diego Lopes! ¡Alex Pereira vs Sergei Pavlovich!" subtitle='¡Brandon Moreno Derrota a Charles Johnson por Decisión Unánime! ¡Jared Gordon Derrota a King Green por Decisión Unánime!' image={hero} date='2026-12-12' author={null} updatedDate='2026-12-13' />
             <section className={styles.article__container}>
                 <article className={styles.article}>
                     <p>Último evento de UFC del año, y que mejor manera de cerrarlo  que un con una pelea por el BMF de la UFC, entre el actual campeón brasileño <Link href='/peleadores/charles-oliveira'>Charles Oliveira</Link> y su compatriota <Link href='/peleadores/diego-lopes'>Diego Lopes</Link> que sube de división para enfrentarlo en las 155lbs. Teniendo además una peleea coestelar espectacular, entre el excampeón de peso medio y peso semipesado <Link href='/peleadores/alex-pereira'>Alex Pereira</Link> que busca una victoria que le permita luchar por ser el primer triple campeón de la historia enfrentando al peligrosísimo luchador ruso <Link href='/peleadores/sergei-pavlovich'>Sergei Pavlovich</Link>. </p>
@@ -52,6 +52,8 @@ export default function UFC335 () {
                     <p>Brutal manera de iniciar esta cartelera estelar, con un chileno <b>Chris Ewert</b> que había iniciado el combate de forma fabulosa, pateando y conectando varios goleps al luchador de Aruba, pero que finalmente sufrió una mano derecha pontente que tardó en hacer efecto, provocando que cayera noqueado con 3 segundos de delay. De esta forma, <b>Damian Pinas</b> se lleva la victoria por nocaut en el primer asalto. </p>
                     <h2>Jared Gordon Derrota a King Green por Decisión Unánime</h2>
                     <p>Gran pelea la que nos dieron estos 2 luchadores estadounidenses, que a punto estuvo de acabar de forma anticlimática, luego de que <b>King Green</b> le hiciera un piquete de ojos a <b>Jared Gordon</b> que le valió una quita de puntos, y que estuvo a punto de dejar a su rival fuera del combate. Finalmente Gordon decidió continuar a pesar de que iba a tener la visión disminuida, y luchó como un guerrero, golpeando su camino hasta la victoria, obteniéndola por decisión unánime luego de 3 asaltos. </p>
+                    <h2>Brandon Moreno Derrota a Charles Johnson por Decisión Unánime</h2>
+                    <p>Genial manera de cerrar el año para el excampeón mexicano <Link href='/peleadores/brandon-moreno'>Brandon Moreno</Link>, quien ante un rival complicado como lo es <b>Charles Johnson</b> fue capaz de dominarlo de principio a fin, con un striking certero en el que conectaba muchísimos más golpes que su rival, practicamente sin recibir daño de su rival. De esta forma se lleva una victoria contundente por decisión unánime. </p>
                     <EndArticle />
                 </article>
                 <AsideChamps />

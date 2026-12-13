@@ -12,7 +12,7 @@ export default function HomeHero () {
             <Link className={styles.homehero__bigArticle} href='/eventos/ufc335'>
                 <Image className={styles.homehero__bigArticle__img} loading='eager' quality={75} src={ufc335} alt='' />
                 <h2 className={styles.home__title}>UFC 335: ¡Charles Oliveira vs Diego Lopes! ¡Alex Pereira vs Sergei Pavlovich!</h2>
-                <span>¡Brandon Moreno vs Charles Johnson! ¡Jared Gordon Derrota a King Green por Decisión Unánime!</span>
+                <span>¡Brandon Moreno Derrota a Charles Johnson por Decisión Unánime! ¡Jared Gordon Derrota a King Green por Decisión Unánime!</span>
             </Link>
             <Link className={`${styles.homehero__article} ${styles.normal2}`} href='/articulos/alex-pereira-mecanico'>
                 <Image className={styles.homehero__article__img} quality={50} src={alexPereiraMecanico} alt='' />
