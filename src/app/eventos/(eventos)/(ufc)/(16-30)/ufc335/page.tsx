@@ -38,10 +38,10 @@ export default function UFC335 () {
                     <p>Lindo combate el que acabamos de presenciar, que se mantuvo practicamente en su totalidad de pie, con ambos luchadores mostrando que no tenían miedo intercambiar golpes. Debido a esto fue difícil puntuar el enfrentamiento, con el estadounidense <b>John Yannis</b> siendo que finalmente se lleva la victoria por decisión dividida. </p>
                     <h2>Michelle Montague Derrota a Jacqueline Cavalcanti por TKO en el segundo asalto</h2>
                     <p>Brutal manera de llevarse la victoria para la neozelandesa <b>Michelle Montague</b>, quien en un combate que parecía estar perdiendo, siendo golpeada en cantidad por su rival portuguesa, fue capaz de encontrar una llave de pie, que al intentar tirarla al suelo, terminaría dislocando el brazo de su rival, sacándole el codo de lugar y obligando al árbitro a parar la pelea, llevándose de esta manera la victoria por TKO en el segundo asalto.</p>
-                    {/* <h2 className={styles.article__fightsHierarchy}>Preliminares</h2>
-                    <h2></h2>
-                    <p></p>
-                    <h2 className={styles.article__fightsHierarchy}>Cartelera Estelar</h2>
+                    <h2 className={styles.article__fightsHierarchy}>Preliminares</h2>
+                    <h2>Junior Tafa Noquea a Quentin Pasley en el Primer Asalto</h2>
+                    <p>Primer nocaut de la noche de la mano del australiano <b>Junior Tafa</b> que con una combinación de 2 golpes, con un recto de derecha y luego un golpe de izquierda avanzando hacia adelante, fue capaz de tumbar al estadounidense <b>Quentin Pasley</b>, para llevarse la victoria por TKO en el primer asalto. </p>
+                    {/* <h2 className={styles.article__fightsHierarchy}>Cartelera Estelar</h2>
                     <h2></h2>
                     <p></p> */}
                     <EndArticle />
