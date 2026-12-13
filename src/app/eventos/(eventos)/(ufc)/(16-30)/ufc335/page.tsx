@@ -47,9 +47,9 @@ export default function UFC335 () {
                     <p>Triste manera de acabar el combate, viéndose finalizado antes de tiempo en el segundo asalto, debido a que el estadounidense de ascendencia mexicana <b>Chris Padilla</b> recibió un rodillazo de <b>Chase Hooper</b> en las zonas bajas, que del dolor le impidió continuar con el combate, aún después de pasados los 5 minutos reglamentarios para intentar recuperarse. Debido a esto el combate termina sin resultado. </p>
                     <h2>Ethyn Ewing Derrota a Kyler Pillips por Decisión Unánime</h2>
                     <p>Buenísima victoria por parte del estadoundiense <b>Ethyn Ewing</b>, quien fue capaz de dominar completamente a su rival y compatriota <b>Kyler Phillips</b>, con un striking excepcional que tuvo contra la reja a su oponente, especialmente durante el úlimo asalto. De esta forma, Ewing se lleva la victoria por decisión unánime y obtiene su tercer victoria consecutiva en la UFC. </p>
-                    {/* <h2 className={styles.article__fightsHierarchy}>Cartelera Estelar</h2>
-                    <h2></h2>
-                    <p></p> */}
+                    <h2 className={styles.article__fightsHierarchy}>Cartelera Estelar</h2>
+                    <h2>Damian Pinas Noquea a Chris Ewert en el Primer Asalto</h2>
+                    <p>Brutal manera de iniciar esta cartelera estelar, con un chileno <b>Chris Ewert</b> que había iniciado el combate de forma fabulosa, pateando y conectando varios goleps al luchador de Aruba, pero que finalmente sufrió una mano derecha pontente que tardó en hacer efecto, provocando que cayera noqueado con 3 segundos de delay. De esta forma, <b>Damian Pinas</b> se lleva la victoria por nocaut en el primer asalto. </p>
                     <EndArticle />
                 </article>
                 <AsideChamps />
