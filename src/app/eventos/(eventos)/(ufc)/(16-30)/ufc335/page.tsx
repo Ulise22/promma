@@ -45,6 +45,8 @@ export default function UFC335 () {
                     <p>Buena victoria para el australiano <b>Cody Haddon</b>, quien en un combate intenso, fue capaz de tomar la espalda de su rival americano y conectar un mataleón en el segundo asalto para someterlo y obtener así su tercer victoria consecutiva en la UFC. </p>
                     <h2>Chase Hooper y Chris Padilla Termina Sin Resultado</h2>
                     <p>Triste manera de acabar el combate, viéndose finalizado antes de tiempo en el segundo asalto, debido a que el estadounidense de ascendencia mexicana <b>Chris Padilla</b> recibió un rodillazo de <b>Chase Hooper</b> en las zonas bajas, que del dolor le impidió continuar con el combate, aún después de pasados los 5 minutos reglamentarios para intentar recuperarse. Debido a esto el combate termina sin resultado. </p>
+                    <h2>Ethyn Ewing Derrota a Kyler Pillips por Decisión Unánime</h2>
+                    <p>Buenísima victoria por parte del estadoundiense <b>Ethyn Ewing</b>, quien fue capaz de dominar completamente a su rival y compatriota <b>Kyler Phillips</b>, con un striking excepcional que tuvo contra la reja a su oponente, especialmente durante el úlimo asalto. De esta forma, Ewing se lleva la victoria por decisión unánime y obtiene su tercer victoria consecutiva en la UFC. </p>
                     {/* <h2 className={styles.article__fightsHierarchy}>Cartelera Estelar</h2>
                     <h2></h2>
                     <p></p> */}
