@@ -41,6 +41,8 @@ export default function UFC335 () {
                     <h2 className={styles.article__fightsHierarchy}>Preliminares</h2>
                     <h2>Junior Tafa Noquea a Quentin Pasley en el Primer Asalto</h2>
                     <p>Primer nocaut de la noche de la mano del australiano <b>Junior Tafa</b> que con una combinación de 2 golpes, con un recto de derecha y luego un golpe de izquierda avanzando hacia adelante, fue capaz de tumbar al estadounidense <b>Quentin Pasley</b>, para llevarse la victoria por TKO en el primer asalto. </p>
+                    <h2>Cody Haddon Somete a Chris Gutierrez en el Segundo Asalto</h2>
+                    <p>Buena victoria para el australiano <b>Cody Haddon</b>, quien en un combate intenso, fue capaz de tomar la espalda de su rival americano y conectar un mataleón en el segundo asalto para someterlo y obtener así su tercer victoria consecutiva en la UFC. </p>
                     {/* <h2 className={styles.article__fightsHierarchy}>Cartelera Estelar</h2>
                     <h2></h2>
                     <p></p> */}
