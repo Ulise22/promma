@@ -24,14 +24,14 @@ export const metadata: Metadata = {
 export default function SergeiPavlovich () {
     return(
         <main>
-            <PeleadoresHero peleadoresImage={fighter} w={21} l={3} d={0} categoria='Peso Pesado' nombre='Sergei Pavlovich' apodo={null} time='2026-10-13' />
+            <PeleadoresHero peleadoresImage={fighter} w={21} l={4} d={0} categoria='Peso Pesado' nombre='Sergei Pavlovich' apodo={null} time='2026-12-14' />
             <section className={styles.peleador__articles__container}>
                 <article className={styles.peleador__article}>
                     <h2 className={styles.peleador__article__title}>¿Quién es Sergei Pavlovich?</h2>
                     <p className={styles.peleador__article__text}>Sergei Pavlovich es un peleador de MMA ruso que compite en la división de peso pesado de la UFC. Siendo uno de los luchadores más letales de la división, con un poder de nocaut aterrador con el que acabó con la mayoría de sus rivales.</p>
                     <p className={styles.peleador__article__text}>Tuvo un inicio espectacular en la UFC, que lo llevó a pelear por el título interino, y aunque perdió e hilo 2 derrotas consecutivas, ha vuelto a la victoria y está siempre al acecho del cinturón de la división. </p>
                     <h2 className={styles.peleador__article__title}>Sergei Pavlovich Récord</h2>
-                    <p className={styles.peleador__article__text}>Sergei Pavlovich posee un récord profesional en MMA de 21-3. Con 16 de sus victorias siendo por la vía del nocaut y 5 siendo por decisión de los jueces. Mientras que de sus 3 derrotas, 2 fueron por la vía del nocaut y sólo 1 por decisión. </p>
+                    <p className={styles.peleador__article__text}>Sergei Pavlovich posee un récord profesional en MMA de 21-4. Con 16 de sus victorias siendo por la vía del nocaut y 5 siendo por decisión de los jueces. Mientras que de sus 4 derrotas, 3 fueron por la vía del nocaut y sólo 1 por decisión. </p>
                     <h2 className={styles.peleador__article__title}>Sergei Pavlovich Historia</h2>
                     <p className={styles.peleador__article__text}>Sergei Vladimirovich Pavlovich nació el 13 de mayo de 1992 en un pueblo ruso llamado Orlovsky, Oblast de Rostov. Era un niño pequeño y delgado aún para su edad, algo por lo que se sentía frustrado. Creció en un hogar bastante sano, con ambos padres presentes, un hermano mayor, ayudando siempre en el huerto de la familia antes de salir a jugar, y una familia que aunque le ponía reglas, no eran muy estrictas, el peor castigo que recibía era no poder salir a la calle. </p>
                     <p className={styles.peleador__article__text}>A los 5 años de edad comenzó a practicar lucha grecorromana, llevado por su hermano mayor que lo sacaba a la hora del recreo y lo llevaba a entrenar. Aunque fue un luchador sólido, a diferencia de otros peleadores que hemos cubierto, no se consolidó como una gran promesa en la lucha olímpica. </p>
